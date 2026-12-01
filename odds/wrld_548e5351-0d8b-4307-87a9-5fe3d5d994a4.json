@@ -1,43 +1,43 @@
 {
  "v": 1,
  "world": "wrld_548e5351-0d8b-4307-87a9-5fe3d5d994a4",
- "updated": "2026-12-01T11:55:57Z",
+ "updated": "2026-12-01T12:26:12Z",
  "interval_minutes": 30,
- "next_rotation_at": 1796127956,
+ "next_rotation_at": 1796129772,
  "runs": 300,
  "walls": 2,
  "seats": 32,
  "reserved": 0,
- "contributors": 55,
- "photos": 65,
+ "contributors": 58,
+ "photos": 68,
  "base": {
-  "chance": 0.582
+  "chance": 0.552
  },
  "tiers": [
   {
    "tier": 1,
    "name": "Server Booster",
-   "chance": 0.147
+   "chance": 0.04
   },
   {
    "tier": 2,
    "name": "Group Member",
-   "chance": 0.15
+   "chance": 0.04
   },
   {
    "tier": 3,
    "name": "Tier 1 Supporter",
-   "chance": 0.147
+   "chance": 0.04
   },
   {
    "tier": 4,
    "name": "Tier 2 Supporter",
-   "chance": 0.147
+   "chance": 0.043
   },
   {
    "tier": 5,
    "name": "Tier 3 Supporter",
-   "chance": 0.15
+   "chance": 0.043
   }
  ],
  "users": {}
