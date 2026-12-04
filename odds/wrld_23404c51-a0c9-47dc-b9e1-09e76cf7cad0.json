@@ -1,9 +1,9 @@
 {
  "v": 1,
  "world": "wrld_23404c51-a0c9-47dc-b9e1-09e76cf7cad0",
- "updated": "2026-12-04T21:51:54Z",
+ "updated": "2026-12-04T22:22:17Z",
  "interval_minutes": 30,
- "next_rotation_at": 1796422905,
+ "next_rotation_at": 1796424729,
  "runs": 300,
  "walls": 10,
  "seats": 160,
