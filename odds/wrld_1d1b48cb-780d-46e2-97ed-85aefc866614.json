@@ -1,9 +1,9 @@
 {
  "v": 1,
  "world": "wrld_1d1b48cb-780d-46e2-97ed-85aefc866614",
- "updated": "2026-12-11T23:49:15Z",
+ "updated": "2026-12-12T00:19:15Z",
  "interval_minutes": 30,
- "next_rotation_at": 1797034755,
+ "next_rotation_at": 1797036555,
  "runs": 300,
  "walls": 1,
  "seats": 16,
@@ -22,12 +22,12 @@
   {
    "tier": 2,
    "name": "Group Member",
-   "chance": 0.94
+   "chance": 0.943
   },
   {
    "tier": 3,
    "name": "Tier 1 Supporter",
-   "chance": 0.94
+   "chance": 0.943
   },
   {
    "tier": 4,
