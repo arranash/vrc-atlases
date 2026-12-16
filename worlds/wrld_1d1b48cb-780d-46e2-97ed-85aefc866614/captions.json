@@ -1,7 +1,7 @@
 {
  "v": 4,
  "world": "wrld_1d1b48cb-780d-46e2-97ed-85aefc866614",
- "updated": "2026-12-16T19:07:07Z",
+ "updated": "2026-12-16T19:37:24Z",
  "captions": [
   "",
   "",
@@ -17,10 +17,11 @@
   "",
   "",
   "",
-  "",
-  "Dawn office Sinclair lamenting"
+  "Dawn office Sinclair lamenting",
+  ""
  ],
  "dates": [
+  "2026-11-26",
   "2026-11-26",
   "2026-11-26",
   "2026-11-26",
@@ -34,11 +35,11 @@
   "2026-11-26",
   "2026-11-26",
   "2026-11-26",
-  "2026-11-26",
-  "2026-11-26",
-  "2026-07-28"
+  "2026-07-28",
+  "2026-11-26"
  ],
  "names": [
+  "ember",
   "ember",
   "ember",
   "ember",
@@ -52,9 +53,8 @@
   "ember",
   "ember",
   "ember",
-  "ember",
-  "ember",
-  "AURELIALOAF"
+  "AURELIALOAF",
+  "ember"
  ],
  "tiers": [
   1,
@@ -63,8 +63,8 @@
   1,
   1,
   1,
-  0,
   1,
+  0,
   1,
   1,
   1,
