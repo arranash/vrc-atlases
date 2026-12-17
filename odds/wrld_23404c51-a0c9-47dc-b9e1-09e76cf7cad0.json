@@ -1,15 +1,15 @@
 {
  "v": 1,
  "world": "wrld_23404c51-a0c9-47dc-b9e1-09e76cf7cad0",
- "updated": "2026-12-17T20:42:55Z",
+ "updated": "2026-12-17T21:13:14Z",
  "interval_minutes": 30,
- "next_rotation_at": 1797541965,
+ "next_rotation_at": 1797543784,
  "runs": 300,
  "walls": 10,
  "seats": 160,
  "reserved": 0,
  "contributors": 765,
- "photos": 1562,
+ "photos": 1563,
  "base": {
   "chance": 0.209
  },
