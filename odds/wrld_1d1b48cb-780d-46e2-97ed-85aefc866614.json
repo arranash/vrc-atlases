@@ -1,9 +1,9 @@
 {
  "v": 1,
  "world": "wrld_1d1b48cb-780d-46e2-97ed-85aefc866614",
- "updated": "2026-12-22T05:17:46Z",
+ "updated": "2026-12-22T05:47:54Z",
  "interval_minutes": 30,
- "next_rotation_at": 1797918466,
+ "next_rotation_at": 1797920273,
  "runs": 300,
  "walls": 1,
  "seats": 16,
@@ -22,7 +22,7 @@
   {
    "tier": 2,
    "name": "Group Member",
-   "chance": 0.94
+   "chance": 0.943
   },
   {
    "tier": 3,
