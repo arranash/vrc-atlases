@@ -1,9 +1,9 @@
 {
  "v": 1,
  "world": "wrld_23404c51-a0c9-47dc-b9e1-09e76cf7cad0",
- "updated": "2026-12-26T17:43:55Z",
+ "updated": "2026-12-26T18:13:53Z",
  "interval_minutes": 30,
- "next_rotation_at": 1798308812,
+ "next_rotation_at": 1798310619,
  "runs": 300,
  "walls": 10,
  "seats": 160,
@@ -17,12 +17,12 @@
   {
    "tier": 1,
    "name": "Server Booster",
-   "chance": 0.67
+   "chance": 0.673
   },
   {
    "tier": 2,
    "name": "Group Member",
-   "chance": 0.673
+   "chance": 0.67
   },
   {
    "tier": 3,
@@ -32,7 +32,7 @@
   {
    "tier": 4,
    "name": "Tier 2 Supporter",
-   "chance": 0.67
+   "chance": 0.673
   },
   {
    "tier": 5,
