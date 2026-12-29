@@ -1,7 +1,7 @@
 {
  "v": 4,
  "world": "wrld_1d1b48cb-780d-46e2-97ed-85aefc866614",
- "updated": "2026-12-29T15:14:06Z",
+ "updated": "2026-12-29T15:44:07Z",
  "captions": [
   "",
   "",
@@ -15,8 +15,8 @@
   "",
   "",
   "",
-  "",
   "Dawn office Sinclair lamenting",
+  "",
   "",
   ""
  ],
@@ -33,10 +33,10 @@
   "2026-11-26",
   "2026-11-26",
   "2026-11-26",
-  "2026-11-26",
   "2026-07-28",
+  "2026-07-08",
   "2026-11-26",
-  "2026-07-08"
+  "2026-11-26"
  ],
  "names": [
   "ember",
@@ -51,10 +51,10 @@
   "ember",
   "ember",
   "ember",
-  "ember",
   "AURELIALOAF",
+  "Zodiac∆ ( Jack hollow)",
   "ember",
-  "Zodiac∆ ( Jack hollow)"
+  "ember"
  ],
  "tiers": [
   1,
@@ -70,9 +70,9 @@
   1,
   1,
   1,
+  0,
   1,
-  1,
-  0
+  1
  ],
  "filled": [
   true,
